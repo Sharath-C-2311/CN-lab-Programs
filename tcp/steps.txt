@@ -1,0 +1,16 @@
+TCP:
+Server side:
+
+ServerSocket
+
+Socket
+
+InputStream
+BufferedReader(new InputStreamReader())
+String
+
+OutputStream
+PrintWriter
+
+BufferedReader(new FileReader(fname))
+
